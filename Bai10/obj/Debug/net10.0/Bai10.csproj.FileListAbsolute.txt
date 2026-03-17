@@ -1,0 +1,14 @@
+D:\GENERIC-COLLECTION\Bai10\bin\Debug\net10.0\Bai10.exe
+D:\GENERIC-COLLECTION\Bai10\bin\Debug\net10.0\Bai10.deps.json
+D:\GENERIC-COLLECTION\Bai10\bin\Debug\net10.0\Bai10.runtimeconfig.json
+D:\GENERIC-COLLECTION\Bai10\bin\Debug\net10.0\Bai10.dll
+D:\GENERIC-COLLECTION\Bai10\bin\Debug\net10.0\Bai10.pdb
+D:\GENERIC-COLLECTION\Bai10\obj\Debug\net10.0\Bai10.GeneratedMSBuildEditorConfig.editorconfig
+D:\GENERIC-COLLECTION\Bai10\obj\Debug\net10.0\Bai10.AssemblyInfoInputs.cache
+D:\GENERIC-COLLECTION\Bai10\obj\Debug\net10.0\Bai10.AssemblyInfo.cs
+D:\GENERIC-COLLECTION\Bai10\obj\Debug\net10.0\Bai10.csproj.CoreCompileInputs.cache
+D:\GENERIC-COLLECTION\Bai10\obj\Debug\net10.0\Bai10.dll
+D:\GENERIC-COLLECTION\Bai10\obj\Debug\net10.0\refint\Bai10.dll
+D:\GENERIC-COLLECTION\Bai10\obj\Debug\net10.0\Bai10.pdb
+D:\GENERIC-COLLECTION\Bai10\obj\Debug\net10.0\Bai10.genruntimeconfig.cache
+D:\GENERIC-COLLECTION\Bai10\obj\Debug\net10.0\ref\Bai10.dll
