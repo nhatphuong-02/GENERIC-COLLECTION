@@ -1,0 +1,11 @@
+D:\GENERIC-COLLECTION\SinhVien\bin\Debug\net10.0\SinhVien.deps.json
+D:\GENERIC-COLLECTION\SinhVien\bin\Debug\net10.0\SinhVien.dll
+D:\GENERIC-COLLECTION\SinhVien\bin\Debug\net10.0\SinhVien.pdb
+D:\GENERIC-COLLECTION\SinhVien\obj\Debug\net10.0\SinhVien.GeneratedMSBuildEditorConfig.editorconfig
+D:\GENERIC-COLLECTION\SinhVien\obj\Debug\net10.0\SinhVien.AssemblyInfoInputs.cache
+D:\GENERIC-COLLECTION\SinhVien\obj\Debug\net10.0\SinhVien.AssemblyInfo.cs
+D:\GENERIC-COLLECTION\SinhVien\obj\Debug\net10.0\SinhVien.csproj.CoreCompileInputs.cache
+D:\GENERIC-COLLECTION\SinhVien\obj\Debug\net10.0\SinhVien.dll
+D:\GENERIC-COLLECTION\SinhVien\obj\Debug\net10.0\refint\SinhVien.dll
+D:\GENERIC-COLLECTION\SinhVien\obj\Debug\net10.0\SinhVien.pdb
+D:\GENERIC-COLLECTION\SinhVien\obj\Debug\net10.0\ref\SinhVien.dll
