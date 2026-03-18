@@ -1,0 +1,15 @@
+D:\GENERIC-COLLECTION\Bai16\bin\Debug\net10.0\Bai16.exe
+D:\GENERIC-COLLECTION\Bai16\bin\Debug\net10.0\Bai16.deps.json
+D:\GENERIC-COLLECTION\Bai16\bin\Debug\net10.0\Bai16.runtimeconfig.json
+D:\GENERIC-COLLECTION\Bai16\bin\Debug\net10.0\Bai16.dll
+D:\GENERIC-COLLECTION\Bai16\bin\Debug\net10.0\Bai16.pdb
+D:\GENERIC-COLLECTION\Bai16\obj\Debug\net10.0\Bai16.GeneratedMSBuildEditorConfig.editorconfig
+D:\GENERIC-COLLECTION\Bai16\obj\Debug\net10.0\Bai16.AssemblyInfoInputs.cache
+D:\GENERIC-COLLECTION\Bai16\obj\Debug\net10.0\Bai16.AssemblyInfo.cs
+D:\GENERIC-COLLECTION\Bai16\obj\Debug\net10.0\Bai16.csproj.CoreCompileInputs.cache
+D:\GENERIC-COLLECTION\Bai16\obj\Debug\net10.0\Bai16.sourcelink.json
+D:\GENERIC-COLLECTION\Bai16\obj\Debug\net10.0\Bai16.dll
+D:\GENERIC-COLLECTION\Bai16\obj\Debug\net10.0\refint\Bai16.dll
+D:\GENERIC-COLLECTION\Bai16\obj\Debug\net10.0\Bai16.pdb
+D:\GENERIC-COLLECTION\Bai16\obj\Debug\net10.0\Bai16.genruntimeconfig.cache
+D:\GENERIC-COLLECTION\Bai16\obj\Debug\net10.0\ref\Bai16.dll
